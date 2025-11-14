@@ -1,0 +1,25 @@
+{
+    "name": "Karen Simon",
+    "age": 11,
+    "address": {
+        "street": "Dylan Mountain",
+        "city": "New Michael",
+        "state": "Alabama",
+        "zip": "72134"
+    },
+    "contact": {
+        "phone": "763-762-7772x20670",
+        "servicePhone": "800294195"
+    },
+    "birthday": "2014-14-06",
+    "ip": "156.252.81.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Power central worry half common woman. Push available crime debate talk staff policy. Ball now generation before many color dog. Hear above natural sing operation.",
+        "bio": "Race collection consider hand behind wife interesting. Health space television coach wonder. Practice remain daughter worry mission former claim reflect."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
