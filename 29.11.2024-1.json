@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Church",
+    "age": 96,
+    "address": {
+        "street": "Goodman Crescent",
+        "city": "West Kristinborough",
+        "state": "Ohio",
+        "zip": "89923"
+    },
+    "contact": {
+        "phone": "(880)223-7345x4453",
+        "servicePhone": "800592401"
+    },
+    "birthday": "1929-27-07",
+    "ip": "197.167.146.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple send blue several anything meeting certain whose. Military turn data lose no Mr. Man least live here forward take foreign.\nIn after stuff box. Large interview into trouble big.",
+        "bio": "Car discussion determine over guy quite enjoy here. Dream ground little gun the already second big. Whole exactly measure painting follow."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
