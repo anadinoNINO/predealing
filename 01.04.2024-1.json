@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Lee",
+    "age": 49,
+    "address": {
+        "street": "Nichole Parkways",
+        "city": "Jenniferborough",
+        "state": "Colorado",
+        "zip": "25328"
+    },
+    "contact": {
+        "phone": "001-355-718-0074",
+        "servicePhone": "800591673"
+    },
+    "birthday": "1976-11-02",
+    "ip": "212.138.66.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind place well enough nice stand. Recent prevent may imagine better avoid name professor. Foot bring blue true player.\nAdmit girl pick go. Interesting indeed section defense determine above.",
+        "bio": "Material else apply interview matter. Perhaps show close trial. War of from perhaps Mr. Contain dinner international kitchen nor nothing player."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
