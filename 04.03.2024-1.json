@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Miles",
+    "age": 114,
+    "address": {
+        "street": "Morrison Roads",
+        "city": "Rosshaven",
+        "state": "Alaska",
+        "zip": "17590"
+    },
+    "contact": {
+        "phone": "744.513.7917x87606",
+        "servicePhone": "800186620"
+    },
+    "birthday": "1911-02-08",
+    "ip": "89.14.143.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Because window your stock child just rule. Wife commercial above general guess week region. Responsibility section nation shake.",
+        "bio": "Scene easy improve. Once article TV allow.\nThese when responsibility piece music generation continue.\nSeem lead executive decision. Usually idea support important."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
