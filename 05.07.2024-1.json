@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Brown",
+    "age": 53,
+    "address": {
+        "street": "Ann Garden",
+        "city": "Janetview",
+        "state": "Indiana",
+        "zip": "30418"
+    },
+    "contact": {
+        "phone": "(601)261-8144",
+        "servicePhone": "800474288"
+    },
+    "birthday": "1972-25-01",
+    "ip": "181.59.89.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear available seat network. Onto include true provide help involve lawyer.\nPeace particular family gas specific system stage. Care almost movement loss camera sea option.",
+        "bio": "Together family computer fund fact at. Raise still meeting billion pattern. Draw ahead food pull just front."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
